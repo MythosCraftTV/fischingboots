@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "flyingfishboots",
+  "version": "${version}",
+  "name": "Flying Fish Boots",
+  "description": "Leather boots that swim faster and launch you out of the water.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["net.flyingfishboots.FlyingFishBootsMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.1.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
